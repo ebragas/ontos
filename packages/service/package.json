@@ -49,23 +49,23 @@
     "start": "./src/node.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "@opentelemetry/api": "1.10.0",
     "@opentelemetry/context-async-hooks": "3.1.1",
     "@opentelemetry/exporter-trace-otlp-proto": "0.301.2",
     "@opentelemetry/resources": "3.1.1",
     "@opentelemetry/sdk-trace": "3.1.1",
-    "@sentry/node": "11.16.0",
+    "@sentry/node": "11.27.0",
     "@vercel/functions": "3.11.3",
     "big.js": "7.0.1",
-    "jose": "6.2.18",
+    "jose": "6.3.1",
     "pg": "8.23.1",
     "pg-query-stream": "4.17.1",
-    "posthog-node": "6.0.5",
+    "posthog-node": "6.9.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/client": "2.5.0",
     "@modelcontextprotocol/sdk": "1.32.2",
     "@osdk/client": "2.92.0",
     "@osdk/client.unstable": "2.92.0",
